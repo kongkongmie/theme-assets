@@ -7,3 +7,4 @@
 | fiddleheads | [Pearson Scott Foresman · Fiddlehead Fern](https://commons.wikimedia.org/wiki/File:Fiddlehead_Fern_(PSF).png)，单色转印 | Public domain |
 | ginkgo-tree | [Ginkgo biloba Larousse Extracted](https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_Larousse_Extracted.png)，取树冠与树干明度转印 | CC0 |
 | lake-ink、lake-silver | 葛饰北斋《信州诹访湖》，取松树、湖岸与屋舍的同一块木刻，提取蓝墨并转换为纸白、靛墨两种印色。[大都会艺术博物馆藏品 39798](https://www.metmuseum.org/art/collection/search/39798) | Public domain / The Met Open Access |
+| spiraea-contact、spiraea-flower、spiraea-paper | Anna Atkins, *Spiraea aruncus (Tyrol)*，分别取枝叶、花穗与曝光纸面。[The Metropolitan Museum of Art，藏品 285421](https://www.metmuseum.org/art/collection/search/285421) | Public domain / The Met Open Access |
