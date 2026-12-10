@@ -31,7 +31,7 @@ ICONS = {
 
 def stamp():
     """圆形橡皮章：外双圈 + 环形字 + 中间「已打印」，油墨不匀用滤镜做。"""
-    red = "#a3473c"
+    red = "#2b2a27"
     txt = "BLUEPRINT ✦ RECEIPT ✦ PRINTED ✦ KKM ✦ "
     return f"""<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'>
 <defs>
@@ -44,7 +44,7 @@ def stamp():
 </filter>
 <path id='ring' d='M110 110m-72 0a72 72 0 1 1 144 0a72 72 0 1 1 -144 0'/>
 </defs>
-<g filter='url(#ink)' fill='none' stroke='{red}' opacity='.9' transform='rotate(-12 110 110)'>
+<g filter='url(#ink)' fill='none' stroke='{red}' opacity='.82' transform='rotate(-12 110 110)'>
  <circle cx='110' cy='110' r='100' stroke-width='5'/>
  <circle cx='110' cy='110' r='91' stroke-width='1.6'/>
  <circle cx='110' cy='110' r='55' stroke-width='1.6'/>
@@ -90,7 +90,29 @@ def pen():
 
 
 ASSETS = dict(ICONS)
-ASSETS.update({"stamp": stamp(), "staple": staple(), "pen": pen()})
+def pencil():
+    """一支削好的铅笔（灰色六角杆 + 原木笔尖 + 石墨），墨水屏里只剩灰阶。"""
+    return """<svg xmlns='http://www.w3.org/2000/svg' width='300' height='56' viewBox='0 0 300 56'>
+<defs>
+<linearGradient id='b' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8d8b86'/><stop offset='.33' stop-color='#b9b7b1'/><stop offset='.34' stop-color='#6f6d68'/><stop offset='.66' stop-color='#5b5955'/><stop offset='.67' stop-color='#8a8883'/><stop offset='1' stop-color='#55534f'/></linearGradient>
+<linearGradient id='w' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ddd2bd'/><stop offset='.5' stop-color='#efe6d4'/><stop offset='1' stop-color='#b9ad97'/></linearGradient>
+<linearGradient id='f' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#c9c9c6'/><stop offset='.4' stop-color='#f2f2f0'/><stop offset='1' stop-color='#8e8e8b'/></linearGradient>
+<filter id='s' x='-10%' y='-60%' width='120%' height='240%'><feGaussianBlur stdDeviation='2'/></filter>
+</defs>
+<g transform='translate(0 4)'>
+<path d='M30 34 L250 34 L290 27 L250 22 L30 22z' fill='#00000030' filter='url(#s)' transform='translate(3 8)'/>
+<rect x='8' y='14' width='22' height='18' rx='3' fill='#a9a7a2'/>
+<rect x='30' y='13' width='18' height='20' fill='url(#f)'/>
+<path d='M34 13v20M38 13v20M44 13v20' stroke='#8e8e8b' stroke-width='.8'/>
+<rect x='48' y='14' width='190' height='18' fill='url(#b)'/>
+<path d='M238 14 L276 21.6 L276 24.4 L238 32z' fill='url(#w)'/>
+<path d='M238 14 q4 3 0 6 q4 3 0 6 q4 3 0 6' fill='none' stroke='#6f6d68' stroke-width='.8'/>
+<path d='M268 20 L284 23 L268 26z' fill='#2e2d2a'/>
+<text x='70' y='26.6' font-family='IBM Plex Mono,monospace' font-size='7.5' font-weight='700' fill='#e9e8e3' letter-spacing='1.6'>BLUEPRINT · HB</text>
+</g></svg>"""
+
+
+ASSETS.update({"stamp": stamp(), "staple": staple(), "pencil": pencil()})
 
 
 async def main():
