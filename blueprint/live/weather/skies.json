@@ -15,7 +15,7 @@
     {"key": "oil-peony", "title": "牡丹", "dark": true, "lift": 18},
     {"key": "heem-cup", "title": "银杯", "dark": true, "lift": 24},
     {"key": "heem-wine", "title": "酒杯", "dark": true, "lift": 8},
-    {"key": "glass-angel", "title": "天使窗", "dark": true},
+    {"key": "glass-angel", "title": "天使窗", "dark": true, "lift": 10},
     {"key": "glass-lily", "title": "百合窗"},
     {"key": "glass-chapel", "title": "长窗", "dark": true},
     {"key": "glass-patch", "title": "彩影"},
