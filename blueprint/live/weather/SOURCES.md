@@ -9,8 +9,8 @@
 - sun 晴 · rain 雨 · rain-night 夜雨 · rain-forest 林雨 · rain-city 城雨
 - snow-day 雪昼 · snow-night 雪夜 · spring-petals 春瓣
 - pool-sun-a 晴波 · pool-sun-b 碧池 · cloud-window 机窗云海
-- oil-peony 牡丹（十七世纪静物画风格，非某一幅原作）
+- oil-peony 牡丹（十七世纪静物画风格，非某一幅原作；动图为花瓣掉落，两段生成视频相接）
 
 ## 公有领域画作
 
-- heem-cup 银杯 · heem-wine 酒杯：Jan Davidsz. de Heem，*Fruit Still Life with a Silver Beaker*，1648。原图取自 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Davidsz_de_Heem_-_Fruit_Still_Life_with_a_Silver_Beaker,_1648.jpg)，作者逝于 1684 年，公有领域。截取局部；动图的光影变化为 AI 生成。
+- heem-cup 银杯 · heem-wine 酒杯：Jan Davidsz. de Heem，*Fruit Still Life with a Silver Beaker*，1648。原图取自 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Davidsz_de_Heem_-_Fruit_Still_Life_with_a_Silver_Beaker,_1648.jpg)，作者逝于 1684 年，公有领域。截取局部；动图里窗外投进来的斑驳光影为 AI 生成，画面本身不变。
