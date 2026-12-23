@@ -1,4 +1,10 @@
-# 空明手札 · 馆藏选页
+# 空明手札 · 图库选页
+
+## 彩绘玻璃窗（AI 生成，Google Flow，经 Nagare 调用）
+
+- glass-angel · glass-lily · glass-chapel · glass-patch · glass-rain · glass-lamp：图案为生成，非某座教堂的原窗，无第三方图片。
+
+## 馆藏
 
 均取自纽约大都会艺术博物馆 [Open Access](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access) 原图。逐件核对馆方 API 的 isPublicDomain=true。仅取景、缩放、WebP 编码。
 

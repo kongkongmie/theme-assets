@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "items": [
+    {"key": "sun", "title": "晴天", "line": "那边是晴天"},
+    {"key": "rain", "title": "雨窗", "line": "那边在下雨"},
+    {"key": "rain-night", "title": "夜雨", "line": "夜里在下雨", "dark": true},
+    {"key": "rain-forest", "title": "森林雨", "line": "山里在下雨"},
+    {"key": "rain-city", "title": "城市夜雨", "line": "城里在下雨", "dark": true, "lift": 13},
+    {"key": "snow-day", "title": "落雪", "line": "那边下雪了"},
+    {"key": "snow-night", "title": "雪夜", "line": "雪还没停", "dark": true, "lift": 6},
+    {"key": "spring-petals", "title": "落花", "line": "花开始落了"},
+    {"key": "pool-sun-a", "title": "晴波", "lift": 8},
+    {"key": "pool-sun-b", "title": "碧池", "lift": 8},
+    {"key": "cloud-window", "title": "机窗", "dark": true, "lift": 12},
+    {"key": "oil-peony", "title": "牡丹", "dark": true, "lift": 18},
+    {"key": "heem-cup", "title": "银杯", "dark": true, "lift": 24},
+    {"key": "heem-wine", "title": "酒杯", "dark": true, "lift": 8},
+    {"key": "glass-angel", "title": "天使窗", "dark": true},
+    {"key": "glass-lily", "title": "百合窗"},
+    {"key": "glass-chapel", "title": "长窗", "dark": true},
+    {"key": "glass-patch", "title": "彩影"},
+    {"key": "glass-rain", "title": "彩窗雨", "line": "外面在下雨", "dark": true},
+    {"key": "glass-lamp", "title": "雨灯", "line": "外面在下雨", "dark": true}
+  ]
+}

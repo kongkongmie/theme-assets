@@ -2,6 +2,36 @@
   "version": 1,
   "items": [
     {
+      "title": "奏乐天使彩窗",
+      "wallpaper": "glass-angel.webp",
+      "cover": "glass-angel.webp"
+    },
+    {
+      "title": "百合彩窗",
+      "wallpaper": "glass-lily.webp",
+      "cover": "glass-lily.webp"
+    },
+    {
+      "title": "尖拱彩窗",
+      "wallpaper": "glass-chapel.webp",
+      "cover": "glass-chapel.webp"
+    },
+    {
+      "title": "彩窗光影",
+      "wallpaper": "glass-patch.webp",
+      "cover": "glass-patch.webp"
+    },
+    {
+      "title": "雨夜彩窗",
+      "wallpaper": "glass-rain.webp",
+      "cover": "glass-rain.webp"
+    },
+    {
+      "title": "彩窗与灯",
+      "wallpaper": "glass-lamp.webp",
+      "cover": "glass-lamp.webp"
+    },
+    {
       "title": "山间绣线菊",
       "wallpaper": "285421.webp",
       "cover": "285421.webp"
